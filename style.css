@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: rgb(141, 132, 120);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+
+.sites {
+  background-color: #4e3d3d;
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 320px;
+}
+
+
+.sites a:hover {
+  background-color: #91a0b1;
+  transform: scale(1.05);
+}
+
+
+.tabuada {
+  text-decoration: none;
+  display: block;
+  margin: 1.25rem auto 0 auto;
+  background-color: #aaabac;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+
+
+.neg_pos{
+  text-decoration: none;
+  display: block;
+  margin: 1.25rem auto 0 auto;
+  background-color: #747474;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.primo{
+  text-decoration: none;
+  display: block;
+  margin: 1.25rem auto 0 auto;
+  background-color: #474747;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.medalhas{
+  text-decoration: none;
+  display: block;
+  margin: 1.25rem auto 0 auto;
+  background-color: #303030;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.dona{
+  text-decoration: none;
+  display: block;
+  margin: 1.25rem auto 0 auto;
+  background-color: #181818;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}

@@ -1,0 +1,98 @@
+/* Reset e padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Fundo da página */
+body {
+  background-color: #3f4144;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2d3748;
+}
+
+/* Caixa principal */
+.caixa {
+  background-color: #f9fafb;
+  padding: 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  width: 340px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caixa:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Título */
+h1 {
+  color: #1e293b;
+  font-size: 1.7rem;
+  margin-bottom: 1.3rem;
+}
+
+/* Labels */
+label {
+  display: block;
+  text-align: left;
+  margin-top: 1rem;
+  color: #374151;
+  font-weight: 600;
+}
+
+/* Campos de entrada */
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1.5px solid #9ca3af;
+  background-color: #f3f4f6;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input[type="number"]:focus {
+  border-color: #4b5563;
+  background-color: #ffffff;
+  box-shadow: 0 0 6px rgba(75, 85, 99, 0.4);
+  outline: none;
+}
+
+/* Botão */
+#btnCalcular {
+  margin-top: 1.4rem;
+  background-color: #374151;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#btnCalcular:hover {
+  background-color: #1f2937;
+  transform: translateY(-2px);
+}
+
+/* Resultado */
+#saida {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  background-color: #e2e8f0;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.1);
+}

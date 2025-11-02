@@ -1,0 +1,101 @@
+/* Reset e estilo base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background-color: #2f2f2f;
+    color: #e5e5e5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Título */
+h1 {
+    text-transform: uppercase;
+    color: #d1d1d1;
+    border: 3px solid #5c5c5c;
+    border-radius: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 12px 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Caixa principal */
+.caixa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: #3f3f3f;
+    padding: 35px 45px;
+    border-radius: 18px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caixa:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+}
+
+/* Campo de entrada */
+input[type="number"] {
+    border: none;
+    text-align: center;
+    outline: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 1.5rem;
+    background-color: #5a5a5a;
+    color: #fff;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 220px;
+    transition: 0.3s;
+}
+
+input[type="number"]:focus {
+    background-color: #707070;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
+
+/* Botão */
+#btnVerificar {
+    padding: 0.8rem 1.5rem;
+    border-radius: 1.3rem;
+    border: none;
+    background-color: #6b6b6b;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#btnVerificar:hover {
+    background-color: #8a8a8a;
+    transform: scale(1.06);
+}
+
+/* Resultado */
+#saida {
+    margin-top: 12px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #f1f1f1;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 12px 24px;
+    box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.4);
+    width: fit-content;
+    animation: aparecer 0.4s ease;
+}
+

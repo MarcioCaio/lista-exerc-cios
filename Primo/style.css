@@ -1,0 +1,109 @@
+/* Reset e estilo base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background-color: rgb(59, 54, 54);
+    color: #2c1f08;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Título principal */
+h1 {
+    text-transform: uppercase;
+    color: #3b2e10;
+    opacity: 0.9;
+    border: 3px solid #3b2e10;
+    border-radius: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 12px 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Caixa principal */
+.caixa {
+    background-color: rgb(136, 128, 120);
+    padding: 35px 45px;
+    border-radius: 18px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    transition: all 0.3s ease;
+}
+
+.caixa:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+}
+
+/* Rótulo e entrada */
+label {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #3a2a0a;
+}
+
+input[type="number"] {
+    border: none;
+    outline: none;
+    text-align: center;
+    padding: 0.8rem 1.3rem;
+    border-radius: 1.4rem;
+    background-color: rgb(46, 43, 37);
+    font-size: 1rem;
+    width: 100%;
+    max-width: 220px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+input[type="number"]:focus {
+    background-color: rgb(159, 163, 156);
+    box-shadow: 0 0 6px rgba(190, 140, 20, 0.6);
+}
+
+/* Botão */
+#btnChecar {
+    padding: 0.8rem 1.6rem;
+    border-radius: 1.3rem;
+    border: none;
+    background-color: rgb(44, 39, 31);
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#btnChecar:hover {
+    background-color: rgb(165, 164, 163);
+    transform: scale(1.07);
+}
+
+/* Resultado */
+#saida {
+    margin-top: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #3b2e10;
+    background-color: rgba(255, 255, 255, 0.75);
+    border-radius: 12px;
+    padding: 10px 24px;
+    box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.15);
+    width: fit-content;
+    animation: aparecer 0.4s ease;
+}
+
+
